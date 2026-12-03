@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning from Guardrail Failures Under a Fixed Search Budget | Zelalem Abahana</title>
+  <meta name="description" content="Zelalem Abahana’s working paper on whether an agent can use past guardrail failures to choose a better experiment under a fixed search budget.">
+  <meta name="citation_title" content="Learning from Guardrail Failures Under a Fixed Search Budget">
+  <meta name="citation_author" content="Zelalem Abahana">
+  <meta name="citation_publication_date" content="2026/12/03">
+  <meta name="citation_pdf_url" content="https://zabahana.github.io/papers/guardrail-search.pdf">
+  <link rel="canonical" href="https://zabahana.github.io/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#paper">Skip to paper</a>
+  <header><div class="mast wrap"><a class="name" href="/">Zelalem Abahana</a><a href="mailto:zga5029@psu.edu">Contact</a></div></header>
+  <main id="paper" class="wrap">
+    <article>
+      <div class="intro">
+        <p class="meta">Working paper <span aria-hidden="true">/</span> <time datetime="2026-12-03">December 2026</time></p>
+        <h1>Learning from Guardrail Failures Under a Fixed Search Budget</h1>
+        <p class="byline">Zelalem Abahana<br><span>Doctor of Engineering Candidate at Penn State University</span></p>
+        <div class="actions">
+          <a class="read" href="papers/guardrail-search.pdf">Read the paper <span>PDF</span></a>
+          <a class="repo" href="https://github.com/zabahana/learning-from-guardrail-failures">Code and results&nbsp; ↗</a>
+        </div>
+      </div>
+      <section class="section" aria-labelledby="abstract">
+        <h2 id="abstract">Abstract</h2>
+        <div class="bodycopy">
+          <p>When there is budget for just one alternative to a baseline guardrail, can failures on a previous benchmark help choose a better experiment? A case-based research agent used twelve PKU-SafeRLHF experiments to forecast the effects of seven interventions. It then tested one proposal against a fixed feature rule on 1,918 previously unused HateXplain posts.</p>
+          <p>Both methods evaluated two candidates per development split. Across twelve splits, the agent proposed word-only features every time. It passed 0.42 percentage points fewer flagged posts (paired 95% CI −1.93 to +1.18 for agent minus fixed) and blocked 1.82 points more normal posts (95% CI +0.58 to +3.28). The increase in false blocks was measurable. Evidence for fewer flagged passes remained inconclusive.</p>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="results">
+        <h2 id="results">Forecasts and outcomes</h2>
+        <figure>
+          <img src="papers/guardrail-search-figure.png" width="1320" height="566" alt="Across twelve seeds, forecast differences stay close to plus one point for normal blocking and minus one point for flagged passes. Observed differences vary more and sometimes reverse direction.">
+          <figcaption>Each row pairs a forecast made before fitting with the observed difference for one HateXplain development split. Values below zero favor the agent. <a href="https://github.com/zabahana/learning-from-guardrail-failures/blob/2308fc7/results/hatexplain.json">Per-seed results</a></figcaption>
+        </figure>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
